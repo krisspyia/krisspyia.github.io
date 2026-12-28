@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <title>Krisspy IA films</title>
-<meta name="claude:search" content="Video portfolio of Aaron, an AI video director working as Krisspy IA. Visitors scroll through full-screen film previews, watch twelve original animated and cinematic shorts with sound, and find contact details. Dark, cinematic showreel site with large condensed titles and a thumbnail rail.">
-<meta name="description" content="Aaron, AI video director. Original 3D animation and cinematic shorts by Krisspy IA.">
+<meta name="claude:search" content="Video portfolio of Aaron, an AI video director working as Krisspy IA. Visitors scroll through full-screen film previews, see client results, watch twelve original animated and cinematic shorts with sound, and find contact details. Dark, cinematic showreel site with large condensed titles and a thumbnail rail.">
+<meta name="description" content="Aaron, AI video director. Animated series, cinematic shorts and social video for clients, brands and his own audience.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0a09">
 <link rel="canonical" href="https://krisspyia.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://krisspyia.github.io/">
 <meta property="og:title" content="Krisspy IA films">
-<meta property="og:description" content="Original 3D animation and cinematic shorts, directed with AI by Aaron.">
+<meta property="og:description" content="Animated series, cinematic shorts and social video, directed with AI by Aaron.">
 <meta property="og:image" content="https://krisspyia.github.io/img/finders-keepers.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="img/icon.svg">
@@ -65,6 +65,9 @@ header .cta{margin-left:auto}
 .txt .lead{font-size:clamp(17px,1.6vw,21px);max-width:36em;margin-top:22px;text-wrap:pretty}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:32px}
 .acts .pill{min-height:60px;padding:0 28px;background:rgba(255,255,255,.17)}
+.proof{list-style:none;margin:40px 0 0;padding:0;display:flex;gap:14px 40px}
+.proof li{max-width:13.5em;font-size:15px;font-weight:600;line-height:1.35}
+.proof b{display:block;font-size:clamp(28px,2.6vw,38px);font-weight:900;font-stretch:76%;line-height:1.05;margin-bottom:4px}
 .more{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:14px;font-weight:750;font-stretch:112%;text-decoration:none}.more:hover{color:var(--hot)}
 
 .band{padding:clamp(108px,10vw,140px) var(--edge) clamp(72px,9vw,130px)}
@@ -77,6 +80,7 @@ header .cta{margin-left:auto}
 .card:nth-child(-n+2){grid-column:span 3}
 .card:nth-child(6){grid-column:span 2}
 .grid.six .card{grid-column:span 3}.grid.six .card:nth-child(n+4){grid-column:span 2}.grid.six .card:first-child{grid-column:1/-1}
+.grid.even .card{grid-column:span 2}
 .shot{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#1a1715}
 .grid.six .card:first-child .shot{aspect-ratio:21/9}
 .shot img,.shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
@@ -85,6 +89,27 @@ header .cta{margin-left:auto}
 .card h3{font-size:clamp(23px,2vw,30px);font-weight:900;font-stretch:80%;text-transform:uppercase;line-height:1.05;margin:16px 0 6px}
 .card:hover h3{color:var(--hot)}
 .card p{color:var(--soft);font-size:16px;line-height:1.5;max-width:44em}
+
+.results{padding-bottom:0}
+.results .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(36px,5vw,84px);align-items:center}
+.results h2{font-size:clamp(50px,7vw,104px)}
+.results .say{color:var(--soft);font-size:clamp(17px,1.4vw,20px);max-width:30em;margin-top:22px;text-wrap:pretty}
+.results .facts{gap:20px 36px}.results .facts div{max-width:9.5em}.results .facts b{font-size:clamp(40px,4vw,58px)}
+.results .src{color:var(--soft);font-size:14px;margin-top:28px}
+.clips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,18px)}
+.clips video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#1a1715}
+.clips strong{display:block;font-size:clamp(22px,2vw,30px);font-weight:900;font-stretch:80%;text-transform:uppercase;line-height:1.05;margin-top:14px}
+.clips span{color:var(--soft);font-size:16px}
+
+.reel{padding-top:0}
+#cinematic,#reel{scroll-margin-top:104px}
+.reel .card{text-decoration:none}
+.reel .grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 18px}
+.reel .card{grid-column:span 1}.reel .card:first-child{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
+.reel .card:first-child .shot{flex:1;aspect-ratio:auto}
+.reel h3{font-size:20px;margin:12px 0 0}.reel .card:first-child h3{font-size:clamp(23px,2vw,30px)}
+.reel .shot b{right:8px;bottom:8px;padding:2px 7px}
+.reel .head{align-items:end}
 
 .about{background:var(--hot);color:#160603}
 .about .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(36px,6vw,96px)}
@@ -101,6 +126,7 @@ header .cta{margin-left:auto}
 .contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(11,10,9,.35),rgba(11,10,9,.9) 78%,var(--bg))}
 .contact .in{width:100%}
 .contact h2{font-size:clamp(50px,9vw,132px)}
+.ask{font-size:clamp(18px,1.6vw,22px);max-width:30em;margin-top:20px;text-wrap:pretty}
 .mail{display:inline-block;margin-top:24px;font-size:clamp(21px,3vw,36px);font-weight:700;text-underline-offset:.2em;text-decoration-thickness:2px;overflow-wrap:anywhere}.mail:hover{color:var(--hot)}
 footer{padding:28px var(--edge) 40px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;color:var(--soft);font-size:14px}
 
@@ -121,19 +147,26 @@ dialog::backdrop{background:#000}
  nav{display:none!important;position:absolute;top:86px;left:var(--edge);right:var(--edge);border-radius:18px;padding:8px;background:rgba(24,21,19,.97)!important}
  nav.open{display:grid!important}nav a{font-size:18px}
 }
+@media(min-width:761px) and (max-width:1100px){.results .in{grid-template-columns:minmax(0,1fr)}.clips{max-width:760px}
+ .reel .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.reel .card:first-child{grid-column:1/-1;grid-row:auto}.reel .card:first-child .shot{flex:none;aspect-ratio:16/9}}
 @media(max-width:760px){
  header{gap:10px;padding-block:16px}.logo{width:78px;margin-right:0}
  .pill{min-height:46px;padding:0 17px}header .cta i{display:none}nav{top:74px}
- .rail{left:var(--edge);right:var(--edge);top:auto;bottom:22px;transform:none;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
- .rail button{width:100%;height:auto;aspect-ratio:1}
- .frame{left:-4px;top:-4px;width:calc((100% - 42px)/7 + 8px);height:calc(100% + 8px);border-radius:8px}
+ .rail{left:var(--edge);right:var(--edge);top:auto;bottom:22px;transform:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+ .rail button{width:100%;height:auto;aspect-ratio:16/10}
+ .frame{left:-4px;top:-4px;width:calc((100% - 28px)/5 + 8px);height:calc(100% + 8px);border-radius:8px}
  .txt{left:var(--edge);top:auto;bottom:118px;bottom:calc(118px + 100lvh - 100svh);transform:none}.txt .lead{margin-top:14px}.acts{margin-top:22px}
+ .proof{margin-top:24px;gap:14px;justify-content:space-between}.proof li{font-size:12.5px;line-height:1.3}
  .shade{background:linear-gradient(rgba(8,7,6,.2) 25%,rgba(8,7,6,.88) 78%)}
  .grid{display:block}.card{width:100%;margin-bottom:38px}.grid.six .card:first-child .shot{aspect-ratio:16/9}
- .about .in{grid-template-columns:minmax(0,1fr)}
+ .reel .grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--edge);margin-inline:calc(var(--edge)*-1);padding-inline:var(--edge);scrollbar-width:none}
+ .reel .card,.reel .card:first-child{grid-column:auto;grid-row:auto;display:block;margin:0;scroll-snap-align:start}.reel .card:first-child .shot{aspect-ratio:16/9}
+ .about .in,.results .in{grid-template-columns:minmax(0,1fr)}
+ .results .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px;margin-top:28px}.results .facts div{font-size:14px;max-width:7.5em}.results .src{margin-top:20px}
+ .clips{grid-template-columns:repeat(3,58%);gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--edge);margin-inline:calc(var(--edge)*-1);padding-inline:var(--edge);scrollbar-width:none}.clips li{scroll-snap-align:start}
  .about li{grid-template-columns:minmax(0,1fr);gap:5px}
 }
-@media(hover:none) and (pointer:coarse) and (prefers-reduced-motion:no-preference){html{scroll-snap-type:y proximity}.panel,#animation{scroll-snap-align:start}}
+@media(hover:none) and (pointer:coarse) and (prefers-reduced-motion:no-preference){html{scroll-snap-type:y proximity}.panel,#results{scroll-snap-align:start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -141,7 +174,7 @@ dialog::backdrop{background:#000}
 <a class="skip" href="#animation">Skip to the films</a>
 <header>
  <a class="logo" href="#top" aria-label="Krisspy IA, back to top"><svg viewBox="0 0 605 352" aria-hidden="true"><use href="#wordmark"/></svg></a>
- <nav class="pill" id="nav" aria-label="Main"><a href="#animation">Animation</a><a href="#cinematic">Cinematic</a><a href="#about">About</a></nav>
+ <nav class="pill" id="nav" aria-label="Main"><a href="#results">Client work</a><a href="#animation">Animation</a><a href="#cinematic">Cinematic</a><a href="#reel">Channel</a><a href="#about">About</a></nav>
  <button class="pill" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
  <a class="pill cta" href="#contact">Get in touch <i></i></a>
 </header>
@@ -153,12 +186,28 @@ dialog::backdrop{background:#000}
   <div class="inner">
    <div class="txt">
     <h1>Original films, directed with AI</h1>
-    <p class="lead">I’m Aaron, an AI video director from Brazil. As Krisspy IA I write, direct, generate and edit 3D animation and cinematic shorts.</p>
+    <p class="lead">I’m Aaron, an AI video director from Brazil. I write, direct, generate and edit animated series, cinematic shorts and social video for clients, brands and my own audience.</p>
     <div class="acts"><button class="pill" type="button" data-film="finders-keepers">Watch Finders Keepers <i></i></button><a class="more" href="#animation">See all films <i></i></a></div>
+    <ul class="proof"><li><b>92M</b>views in 5 days on a client series, as part of the team</li><li><b>16M+</b>views on seven reels from my own channel</li><li><b>95K</b>followers on Instagram</li></ul>
    </div>
   </div>
  </div>
 </section>
+
+<section class="band results" id="results"><div class="in">
+ <div>
+  <p class="kind">Client work</p>
+  <h2>92M views in 5 days</h2>
+  <p class="say">A 3D animated series for the Instagram of a US founder, directed by Gean Mech. I worked on it as part of the team.</p>
+  <div class="facts"><div><b>70</b>reels published</div><div><b>1.3M</b>average views per reel</div><div><b>12</b>reels above 1 million</div></div>
+  <p class="src">Instagram views for December 16–20, 2026, measured on December 21.</p>
+ </div>
+ <ul class="clips" tabindex="0" aria-label="Three most viewed reels">
+  <li><video src="video/client-own-mall.mp4" poster="img/client-own-mall.jpg" muted loop playsinline preload="none" aria-label="Silent excerpt from Own Mall"></video><strong>22.5M views</strong><span>Own Mall</span></li>
+  <li><video src="video/client-dumplings.mp4" poster="img/client-dumplings.jpg" muted loop playsinline preload="none" aria-label="Silent excerpt from Dumplings"></video><strong>21.6M views</strong><span>Dumplings</span></li>
+  <li><video src="video/client-dragon-car.mp4" poster="img/client-dragon-car.jpg" muted loop playsinline preload="none" aria-label="Silent excerpt from Dragon Car"></video><strong>14.4M views</strong><span>Dragon Car</span></li>
+ </ul>
+</div></section>
 
 <section class="band" id="animation"><div class="in">
  <div class="head"><h2>3D animation</h2><p>Six stories of 90 seconds each. Small characters, one clear idea and an ending that lands.</p></div>
@@ -167,14 +216,27 @@ dialog::backdrop{background:#000}
 
 <section class="band" id="cinematic" style="padding-top:0"><div class="in">
  <div class="head"><h2>Cinematic shorts</h2><p>Thirty seconds at the peak of a film that doesn’t exist: horror, action and science fiction, each with a twist.</p></div>
- <div class="grid six" id="gcine"></div>
+ <div class="grid even" id="gcine"></div>
+</div></section>
+
+<section class="band reel" id="reel"><div class="in">
+ <div class="head"><div><p class="kind">My channel</p><h2>16M+ views from seven reels</h2></div><p>Fan parodies of well-known Brazilian bodybuilders and streamers, played completely straight. They open on Instagram, in Portuguese.</p></div>
+ <div class="grid">
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/Db0plnRq7I3/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-ogre.jpg" alt="" loading="lazy"><b>4.3M views</b></div><h3>Cariri vs. the Ogre</h3><p>The most watched one: the prisoner in the tower stops waiting to be rescued.</p></a>
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/DbvnWC5qQxd/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-dungeon.jpg" alt="" loading="lazy"><b>3.4M views</b></div><h3>Cariri’s Dungeon</h3></a>
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/DcTjhyaqJx3/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-flashes.jpg" alt="" loading="lazy"><b>3.4M views</b></div><h3>Flashes of What’s Coming</h3></a>
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/DcJQggyK-c5/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-ending.jpg" alt="" loading="lazy"><b>2.2M views</b></div><h3>The Ending Is the Best Part</h3></a>
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/Db3uSTxKlxk/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-fables.jpg" alt="" loading="lazy"><b>2M views</b></div><h3>Fables of Cariri</h3></a>
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/DfDMTVaKtzf/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-back.jpg" alt="" loading="lazy"><b>641K views</b></div><h3>We’re Back</h3></a>
+  <a class="card" href="https://www.instagram.com/krisspy_ia/reel/DgASxkeqIYm/" target="_blank" rel="noopener"><div class="shot"><img src="img/reel-sunset.jpg" alt="" loading="lazy"><b>531K views</b></div><h3>Sunset Crime Spree</h3></a>
+ </div>
 </div></section>
 
 <section class="band about" id="about"><div class="in">
  <div>
   <h2>The AI generates. I direct.</h2>
-  <p>I’ve made story-driven video with generative AI since 2023, for clients, brands and my own audience. I look at every take the way a cinematographer would: lighting, framing, camera movement, continuity and performance. I review many takes for every shot that stays.</p>
-  <div class="facts"><div><b>95K</b>followers on Instagram</div><div><b>2023</b>directing with AI since</div></div>
+  <p>I’ve worked with generative video since 2023: commercials, campaign films, an educational film for a school, and my own channel. I look at every take the way a cinematographer would: lighting, framing, camera movement, continuity and performance. I review many takes for every shot that stays.</p>
+  <div class="facts"><div><b>2023</b>directing with AI since</div><div><b>12</b>original films on this page</div></div>
  </div>
  <ol>
   <li><strong>Script</strong><span>One idea, a clear arc and a shot list before anything is generated.</span></li>
@@ -187,11 +249,12 @@ dialog::backdrop{background:#000}
 
 <section class="band contact" id="contact"><img src="img/contact.jpg" alt="" loading="lazy"><div class="in">
  <h2>Let’s make a film</h2>
+ <p class="ask">Open to freelance projects and studio roles, remote from Brazil. Send me the idea, the length and the deadline.</p>
  <a class="mail" href="mailto:iakrisspy@gmail.com">iakrisspy@gmail.com</a>
  <div class="acts"><button class="pill" type="button" id="copy">Copy email</button><a class="pill" href="https://www.instagram.com/krisspy_ia/" target="_blank" rel="noopener">Instagram @krisspy_ia <i></i></a></div>
 </div></section>
 </main>
-<footer><span>Aaron, Krisspy IA. Brazil (UTC−3). Portuguese and English.</span><span>All films shown are original personal projects made with AI.</span></footer>
+<footer><span>Aaron, Krisspy IA. Brazil (UTC−3). Portuguese and English.</span><span>Except for the client series and the fan parodies, all films are original personal projects made with AI.</span></footer>
 
 <dialog id="player" aria-labelledby="ptitle"><div class="play">
  <div class="top"><h2 id="ptitle"></h2><button class="pill" type="button" id="close">Close</button></div>
@@ -218,7 +281,7 @@ const films=[
  {s:'late-reflection',t:'Late Reflection',g:'cine',l:'0:30',d:'A 1940s detective notices that his reflection is running a little late.'},
  {s:'straw-oath',t:'Straw Oath',g:'cine',l:'0:30',d:'Once a year something crosses the wheat, and an old farmer’s scarecrow climbs down to meet it.'}
 ];
-const lead=['finders-keepers','shes-faster','good-boy-bad-kite','the-ninth-shield','hollow-saloon','neon-courier','overdue'].map(s=>films.find(f=>f.s===s));
+const lead=['finders-keepers','the-ninth-shield','good-boy-bad-kite','neon-courier','overdue'].map(s=>films.find(f=>f.s===s));
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const label={'3d':'3D animation','cine':'Cinematic short'},all={'3d':['#animation','See all animation'],'cine':['#cinematic','See all cinematic']};
 
@@ -279,8 +342,11 @@ if(!calm)addEventListener('keydown',e=>{const h=tall(),d={ArrowDown:1,PageDown:1
  e.preventDefault();glide(n*h)});
 move();
 
-if(!calm&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.card').forEach(c=>{const b=c.querySelector('.shot');
+if(!calm&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.card[data-film]').forEach(c=>{const b=c.querySelector('.shot');
  c.onmouseenter=()=>go(loop(b,c.dataset.film));c.onmouseleave=()=>{const v=b.querySelector('video');if(v){v.pause();v.style.opacity=0}}});
+
+// Client clips play only while they are on screen.
+if(!calm){const eye=new IntersectionObserver(l=>l.forEach(x=>x.isIntersecting?go(x.target):x.target.pause()),{threshold:.25});document.querySelectorAll('.clips video').forEach(v=>eye.observe(v))}
 
 const pl=$('player'),pv=$('pv');let at=0;
 const open=s=>{at=films.findIndex(f=>f.s===s);if(at<0)return;const f=films[at];$('ptitle').textContent=f.t;$('ptext').textContent=f.d;$('ptext').className='';
@@ -297,7 +363,7 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-film]'),g=
  if(f)open(f.dataset.film);
  if(g)glide(g.dataset.go*tall());
  const j=e.target.closest('a[href^="#"]:not(.skip)'),to=j&&document.querySelector(j.hash);
- if(to&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();glide(to.getBoundingClientRect().top+scrollY)}
+ if(to&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();glide(to.getBoundingClientRect().top+scrollY-parseFloat(getComputedStyle(to).scrollMarginTop))}
  if(!e.target.closest('#menu'))fold(false)});
 $('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('iakrisspy@gmail.com');b.textContent='Email copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email',2500)};
 
